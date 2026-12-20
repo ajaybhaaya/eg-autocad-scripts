@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #EEF9F2;
+    color: #23333D;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #EEF9F2;
+    background-image:
+      linear-gradient(to right, rgba(45, 106, 138, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(45, 106, 138, 0.08) 1px, transparent 1px);
+    background-size: 36px 36px;
+    background-attachment: fixed;
+    color: #23333D;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.heading-gradient {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #4E8DBB 0%, #285478 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.surface-secondary {
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid #CDE5D7;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 32px -8px rgba(40, 84, 120, 0.14);
+}
+
+.tactile-pill {
+  background-color: #34698E;
+  color: #FFFFFF;
+  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.tactile-pill:hover {
+  background-color: #26506E;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -8px rgba(40, 84, 120, 0.28);
+}
+
+.tactile-card {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  box-shadow: 0 12px 32px -8px rgba(40, 84, 120, 0.14);
+}
+
+.tactile-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px -10px rgba(40, 84, 120, 0.22);
+}

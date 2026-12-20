@@ -1,0 +1,301 @@
+; Unit IV Ch 1 Q2: Square Pyramid Horizontal Section
+OSMODE 0
+INSUNITS 4
+-UNITS
+2
+2
+1
+2
+0
+N
+LWDISPLAY 1
+LTSCALE 8
+(setq _ltf (cond ((findfile "acadiso.lin")) ((findfile "acad.lin")) (t "acad.lin")))
+(if (not (tblsearch "LTYPE" "HIDDEN")) (command "_.-LINETYPE" "_L" "HIDDEN" _ltf ""))
+(if (not (tblsearch "LTYPE" "CENTER")) (command "_.-LINETYPE" "_L" "CENTER" _ltf ""))
+-LAYER
+M XY_LINE C 7 XY_LINE LW 0.50 XY_LINE L Continuous XY_LINE
+M VISIBLE_EDGES C 4 VISIBLE_EDGES LW 0.35 VISIBLE_EDGES L Continuous VISIBLE_EDGES
+M HIDDEN_LINES C 2 HIDDEN_LINES LW 0.25 HIDDEN_LINES L HIDDEN HIDDEN_LINES
+M AXIS_CENTER C 1 AXIS_CENTER LW 0.18 AXIS_CENTER L CENTER AXIS_CENTER
+M PROJECTORS_CONSTR C 8 PROJECTORS_CONSTR LW 0.13 PROJECTORS_CONSTR L Continuous PROJECTORS_CONSTR
+M DIMENSIONS_TEXT C 3 DIMENSIONS_TEXT LW 0.18 DIMENSIONS_TEXT L Continuous DIMENSIONS_TEXT
+
+-STYLE
+EG_TEXT
+txt.shx
+0
+1
+0
+N
+N
+N
+CLAYER XY_LINE
+LINE
+10,0
+120,0
+
+CLAYER DIMENSIONS_TEXT
+TEXT
+J
+MC
+5,0
+3.5
+0
+X
+TEXT
+J
+MC
+125,0
+3.5
+0
+Y
+CLAYER VISIBLE_EDGES
+PLINE
+75,-60
+75,-30
+45,-30
+45,-60
+C
+LINE
+75,-60
+60,-45
+
+LINE
+75,-30
+60,-45
+
+LINE
+45,-30
+60,-45
+
+LINE
+45,-60
+60,-45
+
+PLINE
+67.5,-52.5
+67.5,-37.5
+52.5,-37.5
+52.5,-52.5
+C
+CLAYER PROJECTORS_CONSTR
+LINE
+65.7322,-52.5
+67.5,-50.7322
+
+LINE
+62.1967,-52.5
+67.5,-47.1967
+
+LINE
+58.6612,-52.5
+67.5,-43.6612
+
+LINE
+55.1256,-52.5
+67.5,-40.1256
+
+LINE
+52.5,-51.5901
+66.5901,-37.5
+
+LINE
+52.5,-48.0546
+63.0546,-37.5
+
+LINE
+52.5,-44.519
+59.519,-37.5
+
+LINE
+52.5,-40.9835
+55.9835,-37.5
+
+LINE
+75,-60
+75,0
+
+LINE
+67.5,25
+67.5,-52.5
+
+LINE
+75,-30
+75,0
+
+LINE
+67.5,25
+67.5,-37.5
+
+LINE
+45,-30
+45,0
+
+LINE
+52.5,25
+52.5,-37.5
+
+LINE
+45,-60
+45,0
+
+LINE
+52.5,25
+52.5,-52.5
+
+CLAYER VISIBLE_EDGES
+LINE
+45,0
+75,0
+
+LINE
+75,0
+60,50
+
+LINE
+75,0
+60,50
+
+LINE
+45,0
+60,50
+
+LINE
+45,0
+60,50
+
+CLAYER AXIS_CENTER
+LINE
+60,0
+60,50
+
+LINE
+35,25
+85,25
+
+CLAYER DIMENSIONS_TEXT
+TEXT
+J
+MC
+31,22
+3
+0
+V
+TEXT
+J
+MC
+89,28
+3
+0
+T
+TEXT
+J
+MC
+78,-63
+2.5
+0
+a
+TEXT
+J
+MC
+70,-50
+2.2
+0
+1
+TEXT
+J
+MC
+78,-33
+2.5
+0
+b
+TEXT
+J
+MC
+70,-35
+2.2
+0
+2
+TEXT
+J
+MC
+48,-33
+2.5
+0
+c
+TEXT
+J
+MC
+55,-35
+2.2
+0
+3
+TEXT
+J
+MC
+48,-63
+2.5
+0
+d
+TEXT
+J
+MC
+55,-50
+2.2
+0
+4
+TEXT
+J
+MC
+60,-80
+3
+0
+Q2: Square Pyramid (Base 30, Axis 50, one edge parallel/perp to VP) - Horiz Section at 25mm
+; --- INTEGRATED QUESTION BLOCK ---
+CLAYER PROJECTORS_CONSTR
+PLINE
+5.00,64.00
+180.00,64.00
+180.00,96.80
+5.00,96.80
+C
+CLAYER DIMENSIONS_TEXT
+TEXT
+J
+ML
+9.00,91.20
+3.60
+0
+UNIT-IV CH-I Q2: Sections of Solids
+TEXT
+J
+ML
+9.00,85.80
+3.20
+0
+A square pyramid having base edge 30 mm axis height 50mm long is resting on
+TEXT
+J
+ML
+9.00,80.40
+3.20
+0
+its base on the ground with one edge parallel or perpendicular to V.P. It is
+TEXT
+J
+ML
+9.00,75.00
+3.20
+0
+cut by a section plane parallel to the H.P and bisect the axis of the pyramid.
+TEXT
+J
+ML
+9.00,69.60
+3.20
+0
+Draw sectional top view of the section.
+; --- END QUESTION BLOCK ---
+ZOOM E
+OSMODE 4133

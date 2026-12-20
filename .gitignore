@@ -1,0 +1,11 @@
+﻿node_modules/
+eg-portal/node_modules/
+eg-portal/dist/
+eg-portal/.netlify/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
